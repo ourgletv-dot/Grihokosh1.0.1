@@ -1,0 +1,8 @@
+{
+  "name": "গৃহকোষ — Family Budget \u0026 Expense",
+  "description": "মাসভিত্তিক পারিবারিক বাজেট পরিকল্পনা, অ্যাকাউন্ট থেকে স্বয়ংক্রিয় ব্যয় সমন্বয় এবং ইন্টারেক্টিভ খরচের ম্যাপ অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
